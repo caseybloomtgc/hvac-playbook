@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HVAC Owner's Marketing Playbook — Trade Grow Co.</title>
+<meta name="description" content="The no-jargon marketing playbook for HVAC business owners. 11 costly mistakes and the step-by-step fixes to get more calls, more reviews, and more repeat work.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --dark: #085041;
+  --mid: #1D9E75;
+  --teal: #5DCAA5;
+  --light: #E1F5EE;
+  --white: #FFFFFF;
+  --off: #F4FAF7;
+  --text: #0D201B;
+  --muted: #4A6B62;
+  --border: rgba(8,80,65,0.12);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+/* ── HERO ── */
+.hero {
+  background: var(--dark);
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 5rem 2rem 4rem;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 4rem;
+  align-items: center;
+}
+
+.hero-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 1.25rem;
+}
+
+.hero h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  color: var(--white);
+  line-height: 1.15;
+  margin-bottom: 1.5rem;
+}
+
+.hero h1 span { color: var(--teal); }
+
+.hero-sub {
+  font-size: 1.05rem;
+  color: rgba(255,255,255,0.75);
+  max-width: 480px;
+  margin-bottom: 2.5rem;
+  line-height: 1.7;
+}
+
+.hero-cta {
+  display: inline-block;
+  background: var(--mid);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+  margin-bottom: 1rem;
+}
+.hero-cta:hover { background: var(--teal); transform: translateY(-1px); }
+
+.hero-price {
+  display: block;
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  margin-top: 0.6rem;
+}
+
+.hero-image-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-image-wrap img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 32px 80px rgba(0,0,0,0.4);
+}
+
+/* ── PAIN STRIP ── */
+.pain-strip {
+  background: var(--light);
+  padding: 1.25rem 2rem;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.pain-strip p {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--dark);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ── SECTIONS ── */
+.section { padding: 5rem 2rem; }
+.section-inner { max-width: 860px; margin: 0 auto; }
+.section-alt { background: var(--off); }
+
+.section-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--mid);
+  margin-bottom: 0.75rem;
+}
+
+.section h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  color: var(--dark);
+  line-height: 1.2;
+  margin-bottom: 1.25rem;
+}
+
+.section p {
+  font-size: 1rem;
+  color: var(--muted);
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+/* ── MISTAKES GRID ── */
+.mistakes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.mistake-card {
+  background: var(--white);
+  border: 0.5px solid var(--border);
+  border-radius: 12px;
+  padding: 1.25rem 1.25rem 1.25rem 1rem;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  transition: box-shadow 0.2s;
+}
+.mistake-card:hover { box-shadow: 0 4px 20px rgba(8,80,65,0.10); }
+
+.mistake-num {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.6rem;
+  color: var(--teal);
+  line-height: 1;
+  min-width: 32px;
+  padding-top: 2px;
+}
+
+.mistake-text {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text);
+  line-height: 1.45;
+}
+
+/* ── WHO THIS IS FOR ── */
+.for-list {
+  list-style: none;
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.for-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  font-size: 1rem;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.for-list li::before {
+  content: '';
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  border-radius: 50%;
+  background: var(--mid);
+  margin-top: 2px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none'%3E%3Cpath d='M5 10l3.5 3.5L15 7' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size: cover;
+}
+
+/* ── WHAT'S INSIDE ── */
+.inside-list {
+  list-style: none;
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.inside-list li {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  font-size: 0.975rem;
+  color: var(--muted);
+  line-height: 1.6;
+  padding-bottom: 0.85rem;
+  border-bottom: 0.5px solid var(--border);
+}
+
+.inside-list li:last-child { border-bottom: none; }
+
+.inside-bullet {
+  width: 6px;
+  height: 6px;
+  min-width: 6px;
+  border-radius: 50%;
+  background: var(--teal);
+  margin-top: 9px;
+}
+
+/* ── STATS ── */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.stat-card {
+  background: var(--dark);
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+.stat-number {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.8rem;
+  color: var(--teal);
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.4;
+}
+
+/* ── PULLQUOTE ── */
+.pullquote {
+  background: var(--dark);
+  border-radius: 16px;
+  padding: 3rem 2.5rem;
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.pullquote p {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+  color: var(--white);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.pullquote cite {
+  font-size: 13px;
+  color: var(--teal);
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* ── CTA SECTION ── */
+.cta-section {
+  background: var(--dark);
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.cta-section h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  color: var(--white);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.cta-section p {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.65);
+  max-width: 520px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.7;
+}
+
+.cta-box {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  background: var(--mid);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 1.1rem 2.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+}
+.cta-btn:hover { background: var(--teal); transform: translateY(-1px); }
+
+.cta-meta {
+  font-size: 13px;
+  color: rgba(255,255,255,0.4);
+}
+
+/* ── FOOTER ── */
+footer {
+  background: #04231C;
+  padding: 2.5rem 2rem;
+  text-align: center;
+}
+
+.footer-brand {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--teal);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+footer p {
+  font-size: 12px;
+  color: rgba(255,255,255,0.3);
+  line-height: 1.6;
+}
+
+footer a {
+  color: rgba(255,255,255,0.4);
+  text-decoration: none;
+}
+footer a:hover { color: var(--teal); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    padding: 3rem 1.5rem;
+    gap: 2.5rem;
+    text-align: center;
+  }
+  .hero-sub { margin: 0 auto 2rem; }
+  .hero-image-wrap { order: -1; }
+  .hero-image-wrap img { max-width: 320px; }
+  .stats-row { grid-template-columns: 1fr; gap: 1rem; }
+  .mistakes-grid { grid-template-columns: 1fr; }
+  .section { padding: 3.5rem 1.5rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <p class="hero-eyebrow">Trade Grow Co. — Digital Resources for Trades Businesses</p>
+      <h1>Stop losing calls to competitors who are worse at HVAC than you.</h1>
+      <p class="hero-sub">The HVAC Owner's Marketing Playbook covers 11 real mistakes that are costing trades businesses calls, reviews, and repeat work — with plain-English fixes you can act on this week.</p>
+      <a href="https://payhip.com/b/oWvNL" class="hero-cta">Get the Playbook — $17</a>
+      <span class="hero-price">Instant PDF download. No fluff. No jargon.</span>
+    </div>
+    <div class="hero-image-wrap">
+      <img src="HVAC_Owners_Marketing_Playbook_1000px.png" alt="HVAC Owner's Marketing Playbook by Trade Grow Co.">
+    </div>
+  </div>
+</section>
+
+<!-- PAIN STRIP -->
+<div class="pain-strip">
+  <p>Most HVAC owners are great at the technical side. Marketing is a different skill — and nobody teaches it to trades business owners. This playbook does.</p>
+</div>
+
+<!-- WHAT'S INSIDE -->
+<section class="section">
+  <div class="section-inner">
+    <p class="section-label">What's inside</p>
+    <h2>11 mistakes. Plain-English fixes. Real results.</h2>
+    <p>Each chapter covers one mistake that is costing HVAC businesses calls right now — and gives you a step-by-step fix you can action straight away. No theory. No agency speak. Just what works.</p>
+
+    <div class="mistakes-grid">
+      <div class="mistake-card"><span class="mistake-num">01</span><span class="mistake-text">Your Google Business Profile is bleeding calls every day</span></div>
+      <div class="mistake-card"><span class="mistake-num">02</span><span class="mistake-text">You're losing jobs while you sleep</span></div>
+      <div class="mistake-card"><span class="mistake-num">03</span><span class="mistake-text">You're spending on ads with no plan</span></div>
+      <div class="mistake-card"><span class="mistake-num">04</span><span class="mistake-text">Your best leads are already on your books</span></div>
+      <div class="mistake-card"><span class="mistake-num">05</span><span class="mistake-text">You're competing on price and losing on trust</span></div>
+      <div class="mistake-card"><span class="mistake-num">06</span><span class="mistake-text">Reviews are happening to you, not for you</span></div>
+      <div class="mistake-card"><span class="mistake-num">07</span><span class="mistake-text">Your ad spend has no GPS</span></div>
+      <div class="mistake-card"><span class="mistake-num">08</span><span class="mistake-text">Your vans are invisible</span></div>
+      <div class="mistake-card"><span class="mistake-num">09</span><span class="mistake-text">Random marketing, random results</span></div>
+      <div class="mistake-card"><span class="mistake-num">10</span><span class="mistake-text">You're selling equipment, not comfort</span></div>
+      <div class="mistake-card"><span class="mistake-num">11</span><span class="mistake-text">You're invisible to AI search right now</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO THIS IS FOR -->
+<section class="section section-alt">
+  <div class="section-inner">
+    <p class="section-label">Who this is for</p>
+    <h2>Built for HVAC owners who are done guessing.</h2>
+    <p>This is not a course. It is not a coaching programme. It is a practical resource written for people who are busy running a business and need answers fast.</p>
+
+    <ul class="for-list">
+      <li>HVAC business owners running their own marketing with no agency help</li>
+      <li>Operators tired of spending on ads that bring in the wrong customers</li>
+      <li>Business owners with a full schedule in summer but a slow winter every year</li>
+      <li>Trades businesses who know they should be doing more with reviews and referrals but never quite get around to it</li>
+      <li>Any HVAC owner who has ever wondered why a competitor with a worse reputation is winning more work</li>
+    </ul>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="section">
+  <div class="section-inner">
+    <p class="section-label">Why this matters</p>
+    <h2>The numbers behind the mistakes.</h2>
+    <p>These are not abstract problems. They show up in your call volume, your slow seasons, and your profit margin.</p>
+
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-number">80%</div>
+        <div class="stat-label">of HVAC leads go to the first caller back. Most owners miss that window.</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">5x</div>
+        <div class="stat-label">cheaper to keep an existing customer than find a new one. Most owners ignore their list.</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">50%</div>
+        <div class="stat-label">of US searches now show AI-generated answers. Most HVAC businesses are invisible to them.</div>
+      </div>
+    </div>
+
+    <div class="pullquote">
+      <p>One fix, implemented properly, can pay for this playbook a hundred times over in a single week.</p>
+      <cite>Jordan Mercer, Trade Grow Co.</cite>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU GET -->
+<section class="section section-alt">
+  <div class="section-inner">
+    <p class="section-label">What you get</p>
+    <h2>Everything in one straightforward download.</h2>
+
+    <ul class="inside-list">
+      <li><span class="inside-bullet"></span>11 chapters covering the most common and costly HVAC marketing mistakes</li>
+      <li><span class="inside-bullet"></span>Step-by-step fix boxes for each mistake — numbered actions, not vague advice</li>
+      <li><span class="inside-bullet"></span>Plain English throughout — written for trades owners, not marketers</li>
+      <li><span class="inside-bullet"></span>A full action checklist so you always know where to start</li>
+      <li><span class="inside-bullet"></span>Coverage of Google Business Profile, reviews, ads, follow-up, van branding, AI search and more</li>
+      <li><span class="inside-bullet"></span>Instant PDF download — start reading in under a minute</li>
+    </ul>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta-section">
+  <h2>Your next customer is already searching.<br>Make sure they find you.</h2>
+  <p>For $17 you get a full marketing playbook built specifically for HVAC business owners. One extra call from fixing Mistake #1 pays for it ten times over.</p>
+  <div class="cta-box">
+    <a href="https://payhip.com/b/oWvNL" class="cta-btn">Get the Playbook — $17</a>
+    <span class="cta-meta">Instant download. PDF format. No subscription.</span>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">Trade Grow Co.</div>
+  <p>Digital resources for trades businesses.<br>
+  <a href="https://payhip.com/tradegrowco">payhip.com/tradegrowco</a> &nbsp;|&nbsp; 
+  <a href="https://instagram.com/tradegrowco">@tradegrowco</a>
+  </p>
+</footer>
+
+</body>
+</html>
